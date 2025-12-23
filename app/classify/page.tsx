@@ -82,11 +82,7 @@ export default function ClassifyPage() {
 
       alert("Mensagem classificada com sucesso")
     } catch (error) {
-      toast({
-        title: "Erro",
-        description: "Não foi possível classificar a mensagem",
-        variant: "destructive",
-      })
+      alert("Não foi possível classificar a mensagem")
     } finally {
       setLoading(false)
     }
